@@ -1,0 +1,23 @@
+# Node
+node_modules/
+dist/
+.next/
+.nuxt/
+build/
+*.tsbuildinfo
+
+# Secrets
+.env
+.env.local
+.env.*
+!.env.example
+
+# Python
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# IDE
+.vscode/
+.idea/
